@@ -1,3 +1,9 @@
+## [1.0.21](https://github.com/rvagg/js-fhex/compare/v1.0.20...v1.0.21) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#26](https://github.com/rvagg/js-fhex/issues/26)) ([9a18102](https://github.com/rvagg/js-fhex/commit/9a18102ebee6367a7c717479ee04486ef3fdab6d))
+
 ## [1.0.20](https://github.com/rvagg/js-fhex/compare/v1.0.19...v1.0.20) (2026-12-01)
 
 ### Trivial Changes
