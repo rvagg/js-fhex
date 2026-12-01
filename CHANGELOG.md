@@ -1,3 +1,9 @@
+## [1.0.20](https://github.com/rvagg/js-fhex/compare/v1.0.19...v1.0.20) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#25](https://github.com/rvagg/js-fhex/issues/25)) ([afd58ba](https://github.com/rvagg/js-fhex/commit/afd58ba9e884d3d2253480c989866197c96161fc))
+
 ## [1.0.19](https://github.com/rvagg/js-fhex/compare/v1.0.18...v1.0.19) (2026-11-02)
 
 ### Trivial Changes
